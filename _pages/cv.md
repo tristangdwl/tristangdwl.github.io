@@ -66,7 +66,7 @@ Morsy-Osman, M., Sowailem, M., El-Fiky, E., Goodwill, T., Hoang, T., Lessard, S.
 [**fmm3dbie**](https://github.com/fastalgorithms/fmm3dbie) &mdash; June 2024&ndash;Present
 
 ## Teaching
-**MAD4401 Linear Algebra for Data Science** &mdash; Spring 2027\
+**MAD4401 Introduction to Numerical Analysis** &mdash; Spring 2027\
 Undergraduate level, Department of Mathematics, University of Florida
 
 **MAS4115 Linear Algebra for Data Science** &mdash; Fall 2026\
